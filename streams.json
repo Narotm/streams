@@ -1,7 +1,7 @@
 {
-  "default": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
-  "drishyam": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
-  "avengers": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
-  "endgame": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
-  "infinity war": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
+  "default": "https://yellow-limit-4142.narotamd558.workers.dev?url=https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+  "drishyam": "https://yellow-limit-4142.narotamd558.workers.dev?url=https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4",
+  "avengers": "https://yellow-limit-4142.narotamd558.workers.dev?url=https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+  "endgame": "https://yellow-limit-4142.narotamd558.workers.dev?url=https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4",
+  "infinity war": "https://yellow-limit-4142.narotamd558.workers.dev?url=https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"
 }
